@@ -1,6 +1,6 @@
 # Catalog Sorting for Magento 2
 
-Metapackage that installs the catalog sorting module with every rule and sort-order module: listings sorted inside the search engine on precomputed numeric document fields, with out-of-stock products and products without images last, per-store Sort By options, and seven sort orders a shopper can pick.
+Metapackage that installs the catalog sorting module with every rule and sort-order module: listings sorted inside the search engine on precomputed numeric document fields, with out-of-stock products and products without images last, per-store Sort By options, seven sort orders a shopper can pick, and the two directions of the price as Sort By entries of their own.
 
 ```bash
 composer require hryvinskyi/magento2-catalog-sorting-pack
@@ -26,5 +26,6 @@ It installs:
 - `hryvinskyi/magento2-catalog-sorting-reviews-count`, Reviews Count;
 - `hryvinskyi/magento2-catalog-sorting-newest`, New;
 - `hryvinskyi/magento2-catalog-sorting-saving`, Biggest Saving, per customer group.
+- `hryvinskyi/magento2-catalog-sorting-price`, Price: Low to High and Price: High to Low, each in its own direction.
 
 Out-of-stock products last is on after installation; every other rule and sort order is off until switched on per store view. Start with **Stores › Configuration › Catalog › Catalog Sorting**. Each module's README describes its settings and limits.

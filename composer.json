@@ -1,11 +1,11 @@
 {
     "name": "hryvinskyi/magento2-catalog-sorting-pack",
-    "version": "1.0.0",
-    "description": "Catalog sorting for Magento 2 in the search engine: out-of-stock products and products without images last, per-store Sort By options, and the sort orders Best Sellers, Most Viewed, Now in Wishlists, Top Rated, Reviews Count, New and Biggest Saving on precomputed search-document fields.",
+    "version": "1.1.0",
+    "description": "Catalog sorting for Magento 2 in the search engine: out-of-stock products and products without images last, per-store Sort By options, and the sort orders Best Sellers, Most Viewed, Now in Wishlists, Top Rated, Reviews Count, New and Biggest Saving on precomputed search-document fields, and Price: Low to High and Price: High to Low.",
     "type": "metapackage",
     "require": {
         "magento/framework": "*",
-        "hryvinskyi/magento2-catalog-sorting": "1.0.*",
+        "hryvinskyi/magento2-catalog-sorting": "1.1.*",
         "hryvinskyi/magento2-catalog-sorting-options": "1.0.*",
         "hryvinskyi/magento2-catalog-sorting-out-of-stock": "1.0.*",
         "hryvinskyi/magento2-catalog-sorting-no-image": "1.0.*",
@@ -16,7 +16,8 @@
         "hryvinskyi/magento2-catalog-sorting-top-rated": "1.0.*",
         "hryvinskyi/magento2-catalog-sorting-reviews-count": "1.0.*",
         "hryvinskyi/magento2-catalog-sorting-newest": "1.0.*",
-        "hryvinskyi/magento2-catalog-sorting-saving": "1.0.*"
+        "hryvinskyi/magento2-catalog-sorting-saving": "1.0.*",
+        "hryvinskyi/magento2-catalog-sorting-price": "1.0.*"
     },
     "authors": [
         {
